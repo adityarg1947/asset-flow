@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dept_it",
+    "name": "Information Technology",
+    "code": "IT",
+    "managerId": "usr_alex",
+    "managerName": "Alex Rivera",
+    "budget": 450000,
+    "location": "San Francisco HQ",
+    "status": "Active"
+  },
+  {
+    "id": "dept_hr",
+    "name": "Human Resources",
+    "code": "HR",
+    "managerId": "",
+    "managerName": "",
+    "budget": 120000,
+    "location": "Austin Hub",
+    "status": "Active"
+  },
+  {
+    "id": "dept_rd",
+    "name": "Research & Development",
+    "code": "RD",
+    "managerId": "",
+    "managerName": "",
+    "budget": 2400000,
+    "location": "London Lab",
+    "status": "Inactive"
+  }
+]

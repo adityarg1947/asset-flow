@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat_computing",
+    "name": "Computing",
+    "code": "COMP",
+    "type": "Hardware"
+  },
+  {
+    "id": "cat_peripherals",
+    "name": "Peripherals",
+    "code": "PERI",
+    "type": "Hardware"
+  },
+  {
+    "id": "cat_media",
+    "name": "Media Gear",
+    "code": "MEDI",
+    "type": "Hardware"
+  },
+  {
+    "id": "cat_networking",
+    "name": "Networking",
+    "code": "NETW",
+    "type": "Hardware"
+  },
+  {
+    "id": "cat_furniture",
+    "name": "Furniture",
+    "code": "FURN",
+    "type": "Office"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ast_1",
+    "tag": "AF-000001",
+    "name": "MacBook Pro 16\" M3",
+    "categoryId": "cat_computing",
+    "departmentId": "dept_it",
+    "status": "Allocated",
+    "holderId": "usr_alex",
+    "serialNumber": "LAP-2024-001",
+    "purchaseDate": "2024-03-12",
+    "purchaseCost": 3499,
+    "warrantyExpires": "2027-03-12",
+    "photoUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB9P7OKL4h32oQzafUMHFKDQ3SO15Y52E_xwAXJeCm57Qn3lF4o5KhRSAcQNeiwPUDzy8fXTGfB-rhCTNFfJzYC2dqytdO5y93S22MjmXPa0BQXkdCrOfaR64k5W7Tnn6c-S9E9dtz_47GLY0YGPbrjtBpPflUQVhEqsJB6_u-ZJ2YTt9TLtPZyJyRjBaKqXy28rFB9o19FGZHkpG7Hwp3feCX3pfCcBZQwz5EpGXTSIUN2nt-A9gH3eA",
+    "history": [
+      {
+        "id": "hist_1",
+        "date": "2024-01-02T10:00:00.000Z",
+        "action": "Registration",
+        "performedBy": "Alexander Pierce",
+        "notes": "Asset registered in system"
+      }
+    ]
+  },
+  {
+    "id": "ast_2",
+    "tag": "AF-000002",
+    "name": "Dell UltraSharp 32\"",
+    "categoryId": "cat_peripherals",
+    "departmentId": "dept_it",
+    "status": "Available",
+    "serialNumber": "MON-772-B",
+    "purchaseDate": "2024-02-28",
+    "purchaseCost": 899,
+    "warrantyExpires": "2027-02-28",
+    "photoUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnmAFo6R626J_7jxXY6cC5zNBS1eGounUiUbTGBgIpeCyiEzQI-S3cCc7_Oz1eJXoUFrASVROM966GEOOIW5T3_uUIjaQtqX9i_B1Jk2BjOVJIZ-cea-hLY4BjcmBHOmydRjvSkRx5Sezckz8hVNX2ON8M3Cj067OXhEAMsXYJ9DLw6F20e6miPZ55uiRMzzNE-mFxYOO19cIHYN4KhaJUQsiE86qkqHB5znVdSRAH6eW0sTpWSTCwBg",
+    "history": []
+  },
+  {
+    "id": "ast_3",
+    "tag": "AF-000003",
+    "name": "Sony A7IV Camera",
+    "categoryId": "cat_media",
+    "departmentId": "dept_it",
+    "status": "Reserved",
+    "serialNumber": "CAM-09-PRO",
+    "purchaseDate": "2024-04-01",
+    "purchaseCost": 2499,
+    "warrantyExpires": "2027-04-01",
+    "photoUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDcNW37mWtW-hn0vPP4yeYypgKSiBA_3wLFy2Ba_o9sKZIasdK3FWxIqpTlQ1Ga3BMBLwNq2DVDODWghyBsEcfWk-A2TERwHHOpPmkBtxu1vVLN3NIw_UcSdYXCecDAUJR9raYDkB-sVD5JDt0vhyYB5-QaEfve2sy9_j0qjbU_KxDgE9T6offHAVQvNHBQJacYTE0z2bW9W4RvEDNVkjfvLoLEPXMawQFCSJ3YPErSzSecC1IimrAiJw",
+    "history": []
+  }
+]

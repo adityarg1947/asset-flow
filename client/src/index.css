@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #2563eb;
+  --color-primary-container: #3b82f6;
+  --color-on-primary: #ffffff;
+  --color-secondary: #0d9488;
+  --color-secondary-container: #ccfbf1;
+  --color-tertiary: #4b5563;
+  --color-error: #ef4444;
+  --color-background: #f3f4f6;
+  --color-surface: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-surface-container-highest: #cbd5e1;
+  --color-on-surface: #0f172a;
+  --color-on-surface-variant: #475569;
+  --color-outline: #94a3b8;
+  --color-outline-variant: #e2e8f0;
+
+  /* Force exact HEX color definitions matching High Density template */
+  --color-slate-50: #f3f4f6;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+}
+
+/* ==========================================================================
+   HIGH DENSITY DESIGN THEME ENGINE
+   ========================================================================== */
+
+/* 1. Global Page Layout & Spacing Defaults */
+body {
+  font-family: var(--font-sans);
+  background-color: #f3f4f6;
+  color: #111827;
+  letter-spacing: -0.011em;
+}
+
+/* 2. Global High Density Table Overrides */
+table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+}
+
+table th {
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  color: #64748b !important;
+  background-color: #f8fafc !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+table td {
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+  vertical-align: middle !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+/* Row Hover State */
+table tr:hover {
+  background-color: #f8fafc !important;
+}
+
+/* 3. Global High Density Card Spacing */
+.rounded-xl.p-5, 
+.rounded-xl.p-6,
+.p-5,
+.p-6 {
+  padding: 12px !important; /* Extremely tight compact spacing for high information density */
+}
+
+/* Adjust card borders and shadows to look razor-sharp */
+.border-slate-200, .border {
+  border-color: #e2e8f0 !important;
+}
+
+.shadow-2xs, .shadow-xs, .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 1px 3px 0 rgba(0, 0, 0, 0.02) !important;
+}
+
+/* 4. Sleek High Density Forms, Inputs, and Selects */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="datetime-local"],
+select,
+textarea {
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+  font-size: 11px !important;
+  border-radius: 6px !important;
+  border: 1px solid #e2e8f0 !important;
+  background-color: #f8fafc !important;
+  transition: all 0.15s ease-in-out !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: #ffffff !important;
+  border-color: #3b82f6 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.15) !important;
+}
+
+/* 5. Custom Fine Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* 6. Status Pills Alignment matching High Density template */
+.badge-allocated {
+  background-color: #dbeafe !important;
+  color: #1e40af !important;
+}
+.badge-available {
+  background-color: #d1fae5 !important;
+  color: #065f46 !important;
+}
+.badge-maintenance {
+  background-color: #fef3c7 !important;
+  color: #92400e !important;
+}
+

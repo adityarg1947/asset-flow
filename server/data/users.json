@@ -1,0 +1,18 @@
+[
+  {
+    "id": "usr_admin",
+    "name": "Alexander Pierce",
+    "email": "aadupatil30@gmail.com",
+    "password": "$2a$10$U6UvXoYVwZl7fB8s7gZfUuN5R7z2P5A/OaH/L5m9N9H9q6O7A/DSu",
+    "role": "Admin",
+    "createdAt": "2026-07-12T04:15:18.098Z"
+  },
+  {
+    "id": "usr_alex",
+    "name": "Alex Rivera",
+    "email": "alex.rivera@company.com",
+    "password": "$2a$10$U6UvXoYVwZl7fB8s7gZfUuN5R7z2P5A/OaH/L5m9N9H9q6O7A/DSu",
+    "role": "Asset Manager",
+    "createdAt": "2026-07-12T04:15:18.099Z"
+  }
+]
